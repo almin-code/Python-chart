@@ -1,4 +1,5 @@
 import random
+import numpy as np
 
 matrix = []
 
@@ -16,4 +17,9 @@ print(matrix)
 # New standard
 
 matrix_full = [ [random.randint(1, 100) for _ in range(3)] for _ in range(3) ]
+print(matrix_full)
+
+# Numpy example
+
+matrix_numpy = np.random.randint(1, 11, size=(3,3))
 print(matrix_full)

@@ -12,3 +12,8 @@ for i in range(3):
     matrix.append(row)
 
 print(matrix)
+
+# New standard
+
+matrix_full = [ [random.randint(1, 100) for _ in range(3)] for _ in range(3) ]
+print(matrix_full)
